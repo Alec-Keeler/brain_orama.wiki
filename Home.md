@@ -8,4 +8,4 @@ BrainOrama Live (Not Currently Alive)
 * [Sample State](https://github.com/Alec-Keeler/brain_orama_mk2/wiki/Sample-State)
 * [Backend Routes](https://github.com/Alec-Keeler/brain_orama_mk2/wiki/Backend-Routes)
 * [Frontend Routes](https://github.com/Alec-Keeler/brain_orama_mk2/wiki/Frontend-Routes)
-* [MVP List]
+* [MVP List](https://github.com/Alec-Keeler/brain_orama_mk2/wiki/MVP-List)
