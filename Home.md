@@ -5,7 +5,7 @@ Welcome to my full_stack_project wiki!
 BrainOrama Live (Not Currently Alive)
 
 * [Schema](https://github.com/Alec-Keeler/brain_orama_mk2/wiki/Schema)
-* [Sample State]
+* [Sample State](https://github.com/Alec-Keeler/brain_orama_mk2/wiki/Sample-State)
 * [Backend Routes]
 * [Frontend Routes]
 * [MVP List]
