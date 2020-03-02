@@ -1,4 +1,5 @@
-```{
+```
+{
     entities: {
         users: {
             1: {
@@ -39,14 +40,14 @@
                 id: 1,
                 name: "Julius Caesar's Early Campaigns",
                 description: "Learn about the rise of Julius Caesar",
-                classId: 2,
+                subjectId: 2,
                 creatorId: 2
             },
             2: {
                 id: 2,
                 name: "After the Rubicon",
                 description: "Caesar returns to Rome a hero, and begins the sharp transition away from Republican rule",
-                classId: 2,
+                subjectId: 2,
                 creatorId: 1
             }
         },
@@ -73,7 +74,7 @@
                 deckId: 2
             }
         },
-        enrolledClasses: {
+        studiedDecks: {
             1: {
                 id: 1,
                 deckId: 2,
@@ -86,14 +87,14 @@
                 userId: 3,
                 progress: 9
             }
-        },
-        ui: {
-            loading: true/false
-        },
-        errors: {
-            login: ["Incorrect username/password combination"],
-            cardForm: ["Question field cannot be empty", "Answer field cannot by empty"]
-        },
-        session: { currentUserId: 1 }
-    }
+        }
+    },
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ["Incorrect username/password combination"],
+        cardForm: ["Question field cannot be empty", "Answer field cannot by empty"]
+    },
+    session: { currentUserId: 1 }
 }
